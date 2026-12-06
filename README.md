@@ -26,3 +26,11 @@ O LinkedIn não tem API pública para ler ou enviar mensagens diretas. O app do 
 
 ## Para editar o vendedor
 Altere `prompts/vendedor_quasartcode.md` e cole o texto novo no módulo de IA do cenário, no campo "Text prompt", mantendo o bloco `LEAD/EMPRESA/...` no final.
+
+## Pacotes de Social Media
+| Pacote | Entrega | Preço | Por post |
+|---|---|---|---|
+| **Apollo** | 12 posts por mês (3 por semana) | R$ 990/mês (2x R$ 495). Natal: R$ 800 (2x R$ 400) | R$ 82,50 (Natal: R$ 66,67) |
+| **Apollo Premium** | 60 posts por mês, 3 por dia (7h, 15h e 20h, ajustáveis), 5 dias por semana | R$ 2.990/mês (2x R$ 1.495) | R$ 49,83 |
+
+Referência de mercado (mLabs e tabelas de freelancers em 2026): de R$ 1.000 a R$ 2.500 por 12 posts e de R$ 2.500 a R$ 5.000 por 30 posts com legenda.
