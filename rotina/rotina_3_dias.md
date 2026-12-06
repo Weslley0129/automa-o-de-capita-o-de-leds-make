@@ -1,6 +1,6 @@
-# Rotina de vendas no LinkedIn: QuasarTcode (a cada 3 dias)
+# Rotina de vendas no LinkedIn: QuasarTcode (diária, todo dia às 8h37)
 
-Este é o texto da tarefa agendada que o Claude executa a cada 3 dias. Ela usa o Chrome do Weslley (Claude in Chrome), onde o LinkedIn já está logado, e o cenário do Make "QuasarTcode | Vendedor LinkedIn (resposta de fechamento)" (ID 7327522, time 2916904).
+Este é o texto da tarefa agendada que o Claude executa todo dia às 8h37. Ela usa o Chrome do Weslley (Claude in Chrome), onde o LinkedIn já está logado, e o cenário do Make "QuasarTcode | Vendedor LinkedIn (resposta de fechamento)" (ID 7327522, time 2916904).
 
 ## Passo 1: ler a caixa de mensagens
 1. Abra https://www.linkedin.com/messaging/ no Chrome.
