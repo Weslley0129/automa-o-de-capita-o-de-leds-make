@@ -11,6 +11,8 @@ Abaixo estão os **1ºs follow-ups** (Passo 5) para quem recebeu a primeira mens
 
 Ficaram de fora: Marinho Fitness Club e Studio Lorenzato (contato foi por WhatsApp, fora do LinkedIn/Instagram) e os lotes de 07/12 e 11/12 (fora das duas listas de leads da rotina).
 
+**Aprovação:** em 23/12, nesta sessão, o Weslley respondeu "Ok prossiga" à lista dos 11 follow-ups. Envio pendente: falta o Chrome conectado.
+
 ## LinkedIn
 
 | # | Lead | Empresa | ACAO | RESUMO |
